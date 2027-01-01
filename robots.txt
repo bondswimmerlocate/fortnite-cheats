@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bondswimmerlocate.github.io/fortnite-cheats/sitemap.xml

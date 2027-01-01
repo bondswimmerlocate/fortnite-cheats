@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fortnite Aimbot — Smooth Aim Assist, FOV Circle &amp; Visibility Check</title>
+<meta name="description" content="Fortnite Aimbot: smooth aim assist with FOV limit, visibility check and FOV circle. Part of the external Fortnite Cheats overlay for Windows PC.">
+<meta name="keywords" content="fortnite aimbot, fortnite aim assist, fortnite mod menu aimbot, fortnite aimbot 2026, fortnite aimbot download, fortnite smooth aim, fortnite fov circle">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="author" content="bondswimmerlocate">
+<meta name="application-name" content="Fortnite Cheats">
+<link rel="canonical" href="https://bondswimmerlocate.github.io/fortnite-cheats/fortnite-cheats-aim-assist.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fortnite Aimbot — Smooth Aim Assist, FOV Circle &amp; Visibility Check">
+<meta property="og:description" content="Fortnite Aimbot: smooth aim assist with FOV limit, visibility check and FOV circle. Part of the external Fortnite Cheats overlay for Windows PC.">
+<meta property="og:url" content="https://bondswimmerlocate.github.io/fortnite-cheats/fortnite-cheats-aim-assist.html">
+<meta property="og:image" content="https://bondswimmerlocate.github.io/fortnite-cheats/screens/cover.png">
+<meta property="og:site_name" content="Fortnite Cheats">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fortnite Aimbot — Smooth Aim Assist, FOV Circle &amp; Visibility Check">
+<meta name="twitter:description" content="Fortnite Aimbot: smooth aim assist with FOV limit, visibility check and FOV circle. Part of the external Fortnite Cheats overlay for Windows PC.">
+<meta name="twitter:image" content="https://bondswimmerlocate.github.io/fortnite-cheats/screens/cover.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg-0:#0c0a09;--bg-1:#141110;--bg-2:#1c1816;--border:rgba(255,255,255,.08);--border-strong:rgba(255,255,255,.16);--fg:#faf6f3;--fg-muted:#c9b9ae;--fg-dim:#93837a;--accent-1:#ff5c7a;--accent-2:#ff2e4d;--accent-3:#a855f7;--success:#22c55e;--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+*,*::before,*::after{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:'Space Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;background:radial-gradient(1200px 800px at 20% -10%,rgba(255,46,77,.16),transparent 60%),radial-gradient(1000px 800px at 100% 20%,rgba(168,85,247,.12),transparent 60%),var(--bg-0);color:var(--fg);line-height:1.55;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-1);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:32px 24px 64px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 4px;margin-bottom:28px;flex-wrap:wrap}
+.nav-brand{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--fg-muted)}
+.nav-brand span{color:var(--accent-1)}.nav-links{display:flex;gap:16px;font-size:13px;flex-wrap:wrap}.nav-links a{color:var(--fg-muted)}.nav-links a:hover{color:var(--fg);text-decoration:none}
+.hero{position:relative;padding:44px 38px 38px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01)),var(--bg-1);border:1px solid var(--border);overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.hero::before{content:'';position:absolute;inset:-2px;background:conic-gradient(from 180deg at 50% 50%,transparent 0deg,rgba(255,46,77,.30) 90deg,transparent 180deg,rgba(168,85,247,.24) 270deg,transparent 360deg);filter:blur(40px);z-index:0;opacity:.6;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}.hero-inner{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--border-strong);border-radius:999px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-muted);background:rgba(255,255,255,.03)}
+.eyebrow-dot{width:6px;height:6px;border-radius:50%;background:var(--success);box-shadow:0 0 8px rgba(34,197,94,.35)}
+.hero h1{margin:20px 0 12px;font-size:clamp(34px,6vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.03em;background:linear-gradient(180deg,#fff 0%,#ffd6dc 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:17px;color:var(--fg-muted);max-width:780px;margin:0 0 24px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--border-strong);background:rgba(255,255,255,.04);color:var(--fg);transition:transform .12s ease,background .2s ease}
+.btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.08);text-decoration:none}
+.dl-btn{display:inline-flex;line-height:0;border-radius:16px}
+.dl-btn img{display:block;max-width:100%;height:auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:26px 0 0}.stat{padding:14px 16px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.02)}
+.stat-k{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-dim)}.stat-v{margin-top:4px;font-size:19px;font-weight:700;color:var(--fg)}
+section.card{margin-top:22px;padding:26px 28px;border:1px solid var(--border);border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.005))}
+h2{margin:0 0 16px;font-size:20px;font-weight:700;letter-spacing:-.01em}h3{margin:22px 0 8px;font-size:15px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.feat{padding:16px;border:1px solid var(--border);border-radius:12px;background:var(--bg-2)}.feat-t{font-weight:600;font-size:14px;margin:0 0 4px;color:var(--fg)}.feat-d{font-size:13px;color:var(--fg-muted);margin:0}
+.steps{display:flex;flex-direction:column;gap:10px}.step{display:flex;align-items:flex-start;gap:14px;padding:13px 15px;border:1px solid var(--border);border-radius:12px;background:rgba(255,255,255,.02)}
+.step-n{flex-shrink:0;width:28px;height:28px;border-radius:8px;font-family:var(--mono);font-weight:700;font-size:12px;color:#fff;background:linear-gradient(135deg,var(--accent-1),var(--accent-3));display:flex;align-items:center;justify-content:center}.step-t{font-weight:600;font-size:13.5px;margin:2px 0;color:var(--fg)}.step-d{font-size:12.5px;color:var(--fg-muted);margin:0}
+pre{max-width:100%;overflow-x:auto;padding:14px 16px;border-radius:10px;background:var(--bg-0);border:1px solid var(--border);color:var(--fg);font-family:var(--mono);font-size:12.5px}
+code{font-family:var(--mono);font-size:12.5px}.shot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.shot-grid figure{margin:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--bg-2)}.shot-grid img{display:block;width:100%;height:auto}.shot-grid figcaption{padding:8px 12px;font-size:12px;color:var(--fg-muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tag{padding:4px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);font-family:var(--mono);font-size:11px;color:var(--fg-muted)}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.link{padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:rgba(255,255,255,.02)}.link b{display:block;font-size:13.5px;color:var(--fg)}.link span{font-size:12px;color:var(--fg-muted)}
+.faq dt{font-weight:600;margin-top:16px;color:var(--fg)}.faq dd{margin:6px 0 0;color:var(--fg-muted)}p,li{color:var(--fg-muted)}table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--border)}th{color:var(--fg-dim);font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em}td{color:var(--fg-muted)}td b{color:var(--fg)}
+.crumbs{font-size:12px;color:var(--fg-dim);margin-bottom:14px}.crumbs a{color:var(--fg-muted)}
+footer{margin-top:36px;padding:20px 4px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:var(--fg-dim)}footer a{color:var(--fg-muted)}
+@media(max-width:640px){.hero{padding:30px 22px}section.card{padding:20px}}
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Fortnite Aimbot",
+      "alternateName": [
+        "Fortnite Cheats",
+        "Fortnite Cheat",
+        "Fortnite Hacks",
+        "Fortnite Hack",
+        "Fortnite Aimbot",
+        "Fortnite ESP"
+      ],
+      "description": "Fortnite Aimbot: smooth aim assist with FOV limit, visibility check and FOV circle. Part of the external Fortnite Cheats overlay for Windows PC.",
+      "url": "https://bondswimmerlocate.github.io/fortnite-cheats/fortnite-cheats-aim-assist.html",
+      "codeRepository": "https://github.com/bondswimmerlocate/fortnite-cheats",
+      "downloadUrl": "https://github.com/bondswimmerlocate/fortnite-cheats/releases/download/v1.0.0/Fortnite.Cheats.rar",
+      "softwareVersion": "1.0.0",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "UtilitiesApplication",
+      "keywords": "fortnite aimbot, fortnite aim assist, fortnite mod menu aimbot, fortnite aimbot 2026, fortnite aimbot download, fortnite smooth aim, fortnite fov circle",
+      "author": {
+        "@type": "Person",
+        "name": "bondswimmerlocate",
+        "url": "https://github.com/bondswimmerlocate"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the aimbot external?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — the aimbot is part of the external overlay and never injects into Fortnite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I limit the aimbot FOV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — draw the FOV circle and drag the slider to the radius you want."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it aim through walls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — keep the visibility check on and it only aims at targets in line of sight."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which bone should I pick?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Head for precision or chest for softer, more natural aim."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav">
+    <div class="nav-brand"><span>bondswimmerlocate</span>/fortnite-cheats</div>
+    <div class="nav-links">
+      <a href="https://github.com/bondswimmerlocate/fortnite-cheats">github</a>
+      <a href="https://github.com/bondswimmerlocate/fortnite-cheats/blob/main/README.md">readme</a>
+      <a href="seo.html">features</a>
+      <a href="https://github.com/bondswimmerlocate/fortnite-cheats#-how-to-install">setup guide</a>
+      <a href="https://github.com/bondswimmerlocate/fortnite-cheats/releases/download/v1.0.0/Fortnite.Cheats.rar">download</a>
+    </div>
+  </nav>
+  <div class="crumbs"><a href="https://bondswimmerlocate.github.io/fortnite-cheats/">Fortnite Cheats</a> / Aimbot</div>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="eyebrow"><span class="eyebrow-dot"></span> fortnite-cheats-aim-assist · combat · Windows 10/11</span>
+      <h1>Fortnite Aimbot</h1>
+      <p class="hero-sub">Smooth aim assist for Fortnite with an FOV limit, visibility check, projectile-friendly smoothing and a clean FOV circle.</p>
+      <div class="cta-row">
+        <p style="margin:6px 0 0"><a class="dl-btn" href="https://github.com/bondswimmerlocate/fortnite-cheats/releases/download/v1.0.0/Fortnite.Cheats.rar"><img src="media/button.svg" width="356" height="108" alt="Download Fortnite Cheats for Windows"></a></p>
+        <a class="btn" href="index.html">Fortnite Cheats</a>
+        <a class="btn" href="seo.html">All features</a>
+        <a class="btn" href="https://github.com/bondswimmerlocate/fortnite-cheats#-how-to-install">Setup guide</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>What Aimbot does</h2>
+    <p>The <b>Fortnite Aimbot</b> is the combat module of the external overlay. It gently pulls the crosshair toward the selected bone of the target inside a configurable FOV — head, neck or chest — and only when the target is visible, so the aim looks natural on screen.</p><p>Everything is tuned from the <b>Combat</b> tab: FOV radius, smoothing speed, bone priority and the aim-assist FOV circle with adjustable size, color and outline. Bind a hold key to steer the aim only while you hold it, or leave it always-on for a quick warm-up in Creative.</p>
+    <h3>How to use Aimbot</h3>
+    <div class="steps">
+      <div class="step"><div class="step-n">1</div><div><p class="step-t">Open the menu</p><p class="step-d">Press <b>Insert</b> in game — the external overlay opens on top of Fortnite.</p></div></div><div class="step"><div class="step-n">2</div><div><p class="step-t">Pick the aim bone</p><p class="step-d">In <b>Combat → Aimbot</b> choose head, neck or chest priority.</p></div></div><div class="step"><div class="step-n">3</div><div><p class="step-t">Set the FOV and smoothing</p><p class="step-d">Adjust the aim-assist FOV circle size and smoothing speed to taste.</p></div></div><div class="step"><div class="step-n">4</div><div><p class="step-t">Bind a hold key</p><p class="step-d">In <b>Misc → Hotkeys</b> assign a key to hold-to-aim or leave the aimbot always-on.</p></div></div><div class="step"><div class="step-n">5</div><div><p class="step-t">Keep visibility check on</p><p class="step-d">Aim only at targets in line of sight so the crosshair never jumps to players behind walls.</p></div></div>
+    </div>
+    <h3>Where it helps</h3>
+    <ul>
+      <li>Tracking targets with a steady, natural aim pull toward the head.</li><li>Warming up in Creative or Team Rumble before a session.</li><li>Consistent target selection when several players are visible at once.</li><li>Limiting reaction time on quick flicks with the hold-to-aim key.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Aimbot FAQ</h2>
+    <dl class="faq">
+      <dt>Is the aimbot external?</dt><dd>Yes — the aimbot is part of the external overlay and never injects into Fortnite.</dd><dt>Can I limit the aimbot FOV?</dt><dd>Yes — draw the FOV circle and drag the slider to the radius you want.</dd><dt>Does it aim through walls?</dt><dd>No — keep the visibility check on and it only aims at targets in line of sight.</dd><dt>Which bone should I pick?</dt><dd>Head for precision or chest for softer, more natural aim.</dd>
+    </dl>
+    <h3>Related pages</h3>
+    <div class="links">
+      <a class="link" href="fortnite-cheats-esp.html"><b>ESP & Visuals</b><span>Player boxes, names, distance, health and shield bars</span></a><a class="link" href="fortnite-cheats-radar.html"><b>Radar Overlay</b><span>Live minimap with nearby players, chests and storm direction</span></a><a class="link" href="fortnite-cheats-build-helper.html"><b>Build Helper</b><span>Build and edit helpers with configurable delay and hotkeys</span></a><a class="link" href="fortnite-cheats-trainer.html"><b>Fortnite Trainer</b><span>Loot markers, recoil control, hotkeys and local config profiles</span></a><a class="link" href="fortnite-cheats-download.html"><b>Download</b><span>Fortnite.Cheats.rar — free archive for Windows 10/11 x64</span></a>
+      <a class="link" href="https://github.com/bondswimmerlocate/fortnite-cheats#-how-to-install"><b>Installation guide</b><span>DOWNLOADS.md</span></a>
+    </div>
+  </section>
+  <footer>
+    <div>© 2026 Fortnite Cheats · Fortnite Cheats v1.0.0 · Windows 10/11</div>
+    <div><a href="https://github.com/bondswimmerlocate/fortnite-cheats">GitHub</a> · <a href="https://github.com/bondswimmerlocate/fortnite-cheats/releases/tag/v1.0.0">Release</a> · <a href="https://github.com/bondswimmerlocate/fortnite-cheats#-how-to-install">Setup guide</a> · <a href="seo.html">Features</a></div>
+  </footer>
+</div>
+</body>
+</html>
